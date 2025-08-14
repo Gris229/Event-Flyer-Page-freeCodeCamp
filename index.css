@@ -1,0 +1,46 @@
+body {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  margin: 0 auto;
+  width: 100vw;
+  min-height: calc(100vh - 100px);
+  text-align: center;
+  background-color: lightblue;
+  font-family: sans-serif, serif;
+  
+}
+
+li {
+  list-style-type: none;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: red;
+}
+
+h2 {
+  color: blue;
+}
+
+section {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+ul {
+  margin-left: -35px;
+}
+
+hr {
+  width: 75%;
+  border: 1px solid green;
+}
+
+footer {
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 50px;
+}
